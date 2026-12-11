@@ -18,16 +18,16 @@
     <form id="form1" runat="server">
     <input type="button" id="btn_url" value="Open tiff form Url" onclick="_viewer.openUrl('https://www.atalasupport.net/sampledocs/DocCleanMultipage.tif'); return false;" />
     <input type="button" id="Button1" value="Open test.pdf from Url" onclick="_viewer.openUrl('https://www.atalasupport.net/sampledocs/test.pdf'); return false;" />
-    <input type="button" id="btn_dcm" value="Open DocCleanMultipage.tif" onclick="_viewer.openUrl('/Images/DocCleanMultipage.tif'); return false;" />
-    <input type="button" id="btn_ga" value="Open GettysburgAddress.tif" onclick="_viewer.openUrl('/Images/GettysburgAddress.tif'); return false;" />
+    <input type="button" id="btn_dcm" value="Open DocCleanMultipage.tif" onclick="_viewer.openUrl('Images/DocCleanMultipage.tif'); return false;" />
+    <input type="button" id="btn_ga" value="Open GettysburgAddress.tif" onclick="_viewer.openUrl('Images/GettysburgAddress.tif'); return false;" />
     <div id="_toolbar1" class="atala-document-toolbar" style="width: 670px;"></div>
     <div id="_container1" class="atala-document-container" style="width: 670px; height:500px;"></div>
     </form>
     <script type="text/javascript" language="javascript">
-    //var _docUrl = '/Images/DocCleanMultipage.tif';
+    //var _docUrl = 'Images/DocCleanMultipage.tif';
         var _docUrl = 'https://www.atalasupport.net/sampledocs/DocCleanMultipage.tif';
-    var _serverUrl = '/WDVCachingHandler.ashx';
-    var _savePath = '/Saves/';
+    var _serverUrl = 'WDVCachingHandler.ashx';
+    var _savePath = 'Saves/';
     var _viewer = new Atalasoft.Controls.WebDocumentViewer({
     'parent': $('#_container1'), // parent container to put the viewer in
     'toolbarparent': $('#_toolbar1'), // parent container to put the viewer toolbar in

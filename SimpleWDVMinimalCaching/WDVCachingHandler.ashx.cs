@@ -38,7 +38,7 @@ public class WDVCachingHandler : WebDocumentRequestHandler
         {
             string cachedDocFileName = Guid.NewGuid().ToString();
             // This will be what we return
-            string cachedVirtualPath = "/CahcedImages/" + cachedDocFileName;
+            string cachedVirtualPath = "CahcedImages/" + cachedDocFileName;
             // doing this because we need a physical path for the save/download
             string tempPath = Path.Combine(HttpContext.Current.Request.MapPath("/CahcedImages/"), cachedDocFileName); //Make up a temp filename.
 
